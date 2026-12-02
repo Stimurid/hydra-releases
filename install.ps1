@@ -32,15 +32,16 @@ function Get-Bytes([string]$url) { (New-Object Net.WebClient).DownloadData($url)
 function Read-U32BE([byte[]]$b, [int]$i) { ([uint32]$b[$i] -shl 24) -bor ([uint32]$b[$i + 1] -shl 16) -bor ([uint32]$b[$i + 2] -shl 8) -bor [uint32]$b[$i + 3] }
 function Get-Sha256([byte[]]$b) { [BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($b)).Replace('-', '').ToLowerInvariant() }
 # A downloaded blob (SHA-256 already checked) -> the HYDRAPKG1 container bytes: plain = gzip itself; encrypted = HYDRAENC1 around it.
-function Open-HydraBlob([byte[]]$blob) {
+# The passphrase is passed in (asked once at the top level): $script: scope differs between iex, -File and a script block.
+function Open-HydraBlob([byte[]]$blob, [System.Security.SecureString]$Secret) {
   if ($blob.Length -gt 2 -and $blob[0] -eq 0x1f -and $blob[1] -eq 0x8b) {
     $gz = $blob   # plain package: the gzip container itself
   } else {
     $magic = [Text.Encoding]::ASCII.GetBytes("HYDRAENC1`n")
     for ($i = 0; $i -lt 10; $i++) { if ($blob[$i] -ne $magic[$i]) { throw 'Это не пакет HYDRA' } }
     $salt = $blob[10..25]; $iv = $blob[26..41]; $iter = [int](Read-U32BE $blob 42)
-    if (-not $script:Passphrase) { $script:Passphrase = Read-Host 'Пароль сборки HYDRA (его знает владелец)' -AsSecureString }
-    $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($script:Passphrase)
+    if (-not $Secret) { throw 'нужен пароль сборки' }
+    $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($Secret)
     try { $pass = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr) } finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr) }
     Write-Host 'Проверяю пароль (несколько секунд)...'
     $kdf = New-Object Security.Cryptography.Rfc2898DeriveBytes ([Text.Encoding]::UTF8.GetBytes($pass)), ([byte[]]$salt), $iter, ([Security.Cryptography.HashAlgorithmName]::SHA256)
@@ -93,7 +94,10 @@ $sha = Get-Sha256 $blob
 if ($sha -ne $entry.sha256) { throw "SHA-256 не совпал: пакет повреждён или подменён ($sha)" }
 Write-Host 'SHA-256 совпал.'
 
-$pkg = Open-HydraBlob $blob
+if (-not ($blob.Length -gt 2 -and $blob[0] -eq 0x1f -and $blob[1] -eq 0x8b) -and -not $Passphrase) {
+  $Passphrase = Read-Host 'Пароль сборки HYDRA (его знает владелец)' -AsSecureString
+}
+$pkg = Open-HydraBlob $blob $Passphrase
 
 $Dest = [IO.Path]::GetFullPath($Dest)
 $parent = Split-Path $Dest -Parent
@@ -121,7 +125,7 @@ try {
         Write-Host ("Скачиваю индекс чатов для «Смысл» ({0:N1} МБ)..." -f ($ga.size / 1MB))
         if ($Source -match '^https?://') { $gblob = Get-Bytes $ga.url } else { $gblob = [IO.File]::ReadAllBytes((Join-Path $Source $ga.file)) }
         if ((Get-Sha256 $gblob) -ne $ga.sha256) { throw 'SHA-256 индекса не совпал' }
-        [void](Expand-HydraPkg (Open-HydraBlob $gblob) $staging @('semantic_space/graph.local.json'))
+        [void](Expand-HydraPkg (Open-HydraBlob $gblob $Passphrase) $staging @('semantic_space/graph.local.json'))
         if ((Get-Sha256 ([IO.File]::ReadAllBytes($graphNew))) -ne $ga.hash) { throw 'содержимое индекса не совпало с update.json' }
         $graphNote = ('индекс чатов установлен ({0:N1} МБ)' -f ((Get-Item -LiteralPath $graphNew).Length / 1MB))
       }
