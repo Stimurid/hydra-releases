@@ -1,0 +1,5 @@
+*.hydraenc
+*.hydrapkg
+*.zip
+.hydra-build-state.json
+
