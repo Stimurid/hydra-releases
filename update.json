@@ -1,21 +1,39 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.160",
- "generatedAt": "2026-12-02T21:53:44.082Z",
+ "latest": "0.3.161",
+ "generatedAt": "2026-12-02T22:12:36.130Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
  "format": "HYDRAENC1: PBKDF2-SHA256 + AES-256-CBC + HMAC-SHA256 around a HYDRAPKG1 gzip container; see install.ps1",
  "files": 189,
- "optionalAssets": [
-  {
+ "optionalAssets": {
+  "graph": {
    "path": "semantic_space/graph.local.json",
-   "included": false,
-   "why": "size (about 18 MB); the extension works without it and says so in «Смысл»"
+   "hash": "9957200b62390a0fa0643e589a8309a3b057fce1529d61d424fcf15c9ad5cf49",
+   "file": "hydra-graph-9957200b.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.161/hydra-graph-9957200b.hydraenc",
+   "size": 1250430,
+   "sha256": "f0359603a0d0e38b33abd88adc0ed7b133ab16db7730fcb5879bf80824d5f331",
+   "encrypted": true,
+   "release": "v0.3.161",
+   "date": "2026-12-02T22:12:36.130Z",
+   "plainSize": 18005084,
+   "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
- ],
+ },
  "versions": [
+  {
+   "version": "0.3.161",
+   "date": "2026-12-02T22:12:36.130Z",
+   "file": "hydra-0.3.161.hydraenc",
+   "size": 903486,
+   "sha256": "6d2e5828311b12fd79f3d9b09f04d0b7323fbaa74b44d5fb81dfa4058d77a627",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.161/hydra-0.3.161.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCh98Lx1QjSM9kqc4lKBAPLm4lf+0DVSpE+XpJcm42pxTAA9CQNA+7wb+s28YyvsB1zP9RJB0BYYSYO6ZpUnQv1B4uJyRzPm28RJkRMpxAyVNHF/kl30zzS0maEOQP/eLqMOaRs48iVE4OrZX09OUWM1ELVdfLv3Vw8+ISSQbzduIOMlgqusuo4Ip51CrWw5/3vKzqO5HojEH1wsJaQz0lnCgPqwKwKyVo5VCSPzYgqvSJxuamsApaboDHiA7QEs8MGO22UkesUoUMQRg1GogaHY+KZ5vo5JYHazWK6t1zbIGX7P6zSg46IrSJHiOqUI2qA1LadZz3GMEYqHeCoZcaEuDplRANJ5fTiGJLDInMddsDfbPK6oPW0Tfe1Vh5G31JH3ORPnm+/1Vaky2LbOrGw7xS51Qk58rWK0AHJ8LwgXcE+Gj9jYAn8UhYKzQsvVHTZaEq6/S0I9PagWNwV4CjGrwYISusA3Cxih+uk08SQrM+nGzdnKJh4HEcmgUAIVI4S1LyhvmMCZ7TIepdPWYz5qqkz6lITB1vpa+hg8B6gXdPep3Y4ys/LvC2BJHYljoOjCzztiKM3YPlsuFJDjybQmrgS60/u5qXQ9dFNK7QEfvCSAvIqF2qnJrtuSzNXd32NzL2hs1w+vyID5FDILjlOAxr0L/"
+  },
   {
    "version": "0.3.160",
    "date": "2026-12-02T21:53:44.082Z",
