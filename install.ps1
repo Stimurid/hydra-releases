@@ -28,7 +28,7 @@ function Get-Bytes([string]$url) { (New-Object Net.WebClient).DownloadData($url)
 function Read-U32BE([byte[]]$b, [int]$i) { ([uint32]$b[$i] -shl 24) -bor ([uint32]$b[$i + 1] -shl 16) -bor ([uint32]$b[$i + 2] -shl 8) -bor [uint32]$b[$i + 3] }
 
 Write-Host 'HYDRA: читаю список версий...'
-if ($Source -match '^https?://') { $updText = [Text.Encoding]::UTF8.GetString((Get-Bytes ("$Source/update.json?t=" + [DateTime]::UtcNow.Ticks)))  # raw.githubusercontent caches ~5 min }
+if ($Source -match '^https?://') { $updText = [Text.Encoding]::UTF8.GetString((Get-Bytes ("$Source/update.json?t=" + [DateTime]::UtcNow.Ticks))) }
 else { $updText = [IO.File]::ReadAllText((Join-Path $Source 'update.json'), [Text.Encoding]::UTF8) }
 $upd = $updText | ConvertFrom-Json
 if ($upd.schema -ne 'hydra.update.v1') { throw 'update.json: неизвестный формат' }
