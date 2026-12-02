@@ -13,7 +13,9 @@
 1. Откройте PowerShell (Win+R → `powershell`) и выполните:
 
    ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/Stimurid/hydra-releases/main/install.ps1 | iex"
+   powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ([Text.Encoding]::UTF8.GetString((New-Object Net.WebClient).DownloadData('https://raw.githubusercontent.com/Stimurid/hydra-releases/main/install.ps1')).TrimStart([char]0xFEFF))"
+
+   (Не `irm … | iex`: в Windows PowerShell 5.1 он читает файл не в UTF-8 и ломает русский текст установщика.)
    ```
 
    Установщик спросит пароль сборки (его знает владелец; сборки зашифрованы), скачает последнюю версию, сверит SHA-256 и положит расширение в `%USERPROFILE%\HYDRA\extension\chatgpt`

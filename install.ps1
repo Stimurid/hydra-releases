@@ -4,7 +4,7 @@
   (update.json "encrypted": true) asks for the owner's HYDRA build passphrase.
 
   Run (PowerShell):
-    irm https://raw.githubusercontent.com/Stimurid/hydra-releases/main/install.ps1 | iex
+    powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ([Text.Encoding]::UTF8.GetString((New-Object Net.WebClient).DownloadData('https://raw.githubusercontent.com/Stimurid/hydra-releases/main/install.ps1')).TrimStart([char]0xFEFF))"
   or, after downloading this file:
     powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1 [-Dest <folder>] [-Version 0.3.156]
 
