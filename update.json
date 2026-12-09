@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.181",
- "generatedAt": "2026-12-09T14:39:15.311Z",
+ "latest": "0.3.182",
+ "generatedAt": "2026-12-09T16:13:08.570Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -11,19 +11,29 @@
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
-   "hash": "9957200b62390a0fa0643e589a8309a3b057fce1529d61d424fcf15c9ad5cf49",
-   "file": "hydra-graph-9957200b.hydraenc",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.161/hydra-graph-9957200b.hydraenc",
-   "size": 1250430,
-   "sha256": "f0359603a0d0e38b33abd88adc0ed7b133ab16db7730fcb5879bf80824d5f331",
+   "hash": "f8f3e1909f96ad0872cdfa37fd09aad2b704910f06ef7c642e48b032c6d45242",
+   "file": "hydra-graph-f8f3e190.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.182/hydra-graph-f8f3e190.hydraenc",
+   "size": 1268590,
+   "sha256": "c526a7051b5162acf6d06133307241ef84a4f2e4b7278bf33ac94ddf649c70cf",
    "encrypted": true,
-   "release": "v0.3.161",
-   "date": "2026-12-02T22:12:36.130Z",
-   "plainSize": 18005084,
+   "release": "v0.3.182",
+   "date": "2026-12-09T16:13:08.570Z",
+   "plainSize": 18201898,
    "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
  },
  "versions": [
+  {
+   "version": "0.3.182",
+   "date": "2026-12-09T16:13:08.570Z",
+   "file": "hydra-0.3.182.hydraenc",
+   "size": 933070,
+   "sha256": "c4c9e2674ca10a53d2846a24aa86dcaa28100ee71078f04900e7882d9a95f37b",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.182/hydra-0.3.182.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCvEz0gkFNvlPiATmnjNbSJ4unvxPESQYXjRoU/6EOeloAA9CQCshTlnQ6fbphowPJ9A91Uxiku6eCoEjFzI38Vqxbr98o6JCe4w8Ve6uDSZth4k1w5/Cur0rQzZOUuwOxChXtSguYRns//Jj98RSY6x7vO2/VFovEGmaP3Wk4d4iQJACjGuhldDYmK5as4ygEFi4sB+2SEiJP31j+5if3bpFbr/V/DwRfsH3HNpAl5BoGFu0fIS3X0HCs/FDoPiFI2JRm8d0GNVQmnHGTug4UEsbM4WnVBfWIJrl3sq0B54W8+UV5jycnlwXPiT8nRqMWvd5LN6A8iXbg80NM697mx6qlttKRVbYaOt1Jxi86by1FM+IceADGMLYj+RbqOg83YwCgIIuXZAcl3THd8hR/prPmD4Os6OajbghAjDpxX63DBtwc0TB7ytFAcieERxRYFZfWfIy4lRAmxvrcNREv62w7qFZKSQUdhyc41rCfXDXNOObnNz8+lafoAPn3Q45BlhoOAdTZjWl2DDfbZ/EmjWVSwpdFRN/LRu9QY+PRqdSzi5KZzXFV6KasahluB6MhkUG+FFJpj5ZBZJBBuiIno323o4veNaFKnKcsX7igjqefX2nDmRltA9aGtnnpxvZpB2F2d93NeAhk8miMAV7wAmyDxV4ziIC/6QXBfBeiF3aXhpXVQ=="
+  },
   {
    "version": "0.3.181",
    "date": "2026-12-09T14:39:15.311Z",
