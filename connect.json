@@ -1,0 +1,29 @@
+{
+  "assets": {
+    "basic": {
+      "bytes": 59236,
+      "name": "hydra-connect-basic-0.2.0.zip",
+      "profile": "basic",
+      "sha256": "0637e3f352646bc23b2493414b7b9a82148091bb2ed1874b7f0fbf74af220986",
+      "url": "https://github.com/Stimurid/hydra-releases/releases/download/connect-v0.2.0/hydra-connect-basic-0.2.0.zip"
+    },
+    "full": {
+      "bytes": 1183296,
+      "name": "hydra-connect-full-0.2.0.zip",
+      "profile": "full",
+      "sha256": "23159004337cb5ab25c0eaff9173903dde7112edc0b9b170f15d2445428f704e",
+      "url": "https://github.com/Stimurid/hydra-releases/releases/download/connect-v0.2.0/hydra-connect-full-0.2.0.zip"
+    }
+  },
+  "minimumExtensionVersion": "0.3.205",
+  "publishedAt": "2026-12-15T23:52:16.143512Z",
+  "releaseUrl": "https://github.com/Stimurid/hydra-releases/releases/tag/connect-v0.2.0",
+  "schema": "hydra.connect.release.v1",
+  "signature": {
+    "algorithm": "ed25519",
+    "namespace": "file",
+    "publicKeyFingerprint": "SHA256:ZiJapE9aTnYt7L84tCBIJ4aoERxjpY2HKSiLB60/B7k"
+  },
+  "sourceCommit": "bd6d88d8cb2e0bf435c5162a22a4419d196967c8",
+  "version": "0.2.0"
+}
