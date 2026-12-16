@@ -2,7 +2,7 @@
 
 ## HYDRA Connect
 
-[Basic и Full](https://github.com/Stimurid/hydra-releases/releases/tag/connect-v0.2.2) поставляются в отдельных ZIP. Внутри каждого есть руководство на русском и английском в папке guide. Откройте guide.html. Подпись connect.json.sig проверяется по содержимому connect.json.
+[Basic и Full](https://github.com/Stimurid/hydra-releases/releases/tag/connect-v0.2.3) поставляются в отдельных ZIP. Внутри каждого есть руководство на русском и английском в папке guide. Откройте guide.html. Подпись connect.json.sig проверяется по содержимому connect.json.
 
 Собственный код HYDRA и HYDRA Connect распространяется на условиях [MIT](LICENSE), © 2026 Stimurid. В Connect 0.2.2 исправлена прежняя пометка UNLICENSED в метаданных npm. Тот и сторонние компоненты сохраняют свои лицензии. Репозиторий разработки остаётся закрытым.
 
