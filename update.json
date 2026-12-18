@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.219",
- "generatedAt": "2026-12-18T00:27:40.512Z",
+ "latest": "0.3.220",
+ "generatedAt": "2026-12-18T00:34:41.961Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.220",
+   "date": "2026-12-18T00:34:41.961Z",
+   "file": "hydra-0.3.220.hydraenc",
+   "size": 1022062,
+   "sha256": "0ced59d1932c5196656403315644479015d34e2a10e04b026c9a1c3f7419efb5",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.220/hydra-0.3.220.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCprFgOVIWCxw2Jg1kF/h8EVQX4b1QAceZcVZgktaXZE3AA9CQCWa07QWEJB8MNSgK/ErLv7nbaGJBY6nM4UZ5Udii4DBO/T7enDEC2HWnttQvIozmOTCUwwUQmnKnY6nwi9O7ltEJMV73ykkMXeaZjx55ssNGDcKp0qVPANSsK7Y07QTidHYH4v4mlKj2GBd5Y+V9Cuxsg9/jbSuuEjGXZf54VGGwSwrGmyx1ebMspGKM+IsSg=="
+  },
   {
    "version": "0.3.219",
    "date": "2026-12-18T00:27:40.512Z",
