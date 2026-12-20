@@ -1,13 +1,13 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.222",
- "generatedAt": "2026-12-19T10:31:22.514Z",
+ "latest": "0.3.223",
+ "generatedAt": "2026-12-20T14:58:12.732Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
  "format": "HYDRAENC1: PBKDF2-SHA256 + AES-256-CBC + HMAC-SHA256 around a HYDRAPKG1 gzip container; see install.ps1",
- "files": 213,
+ "files": 216,
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.223",
+   "date": "2026-12-20T14:58:12.732Z",
+   "file": "hydra-0.3.223.hydraenc",
+   "size": 1037790,
+   "sha256": "6a9e978ba9deb96b82135a0fbb58a74fd2906b76ecd6b4c319c801eab8eb39ca",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.223/hydra-0.3.223.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCtYvRzZX368a6omXxDqIF0tQCjXMZUOPPmQ0G52UuJiPAA9CQGHss3W0Ykve8RF/IT5Z6D+yIo2TC5QMBmY7DcxZ8mJV7SMaDba1myu+fMTpCrk2h7Z3s+rFMITWA94ndcY5slp+6M2UyG2a4QbV0DptUqKIVREJ36EGx3c1KtUV74Hh4w2UX7jwUL64tN5NphVZXT42g8YLzWWIilATw/7aKSUuDt4kKbzPjPXA3nB7OGb76CJ92PUS+qyBATgy4INYzCYRDPqa3cAwDVsU8KmwRu2qYPmuZczbaZF983Xxm1ooCYbx52eI/KlAGeWpY+aBLCDgbRY1KsND2HAc5ZHUIff+194jXer4NfMHknJ4v8w041IaoOtWUY5WVI5rAq8EkD3TwZL0xsyxVwFQmq/hdgLneJc2C3rhLvMCNKUGWKFloSZhxZC7w9KEv6rq+hBX3cjJVek5bjUMCTC1mqVzXSPT7anqSn8K/wIaq3xth8eGqdPQ3A6PJjdd3mXlH29xfwJXN4lYeU4U/s5EEhA+lH+1GxxzGowFB+0N4AZx+NUSlt1QiPK3JNfQlagNgDv/KQvD4ePebQiYSQBk8i9RT0x/ZUus/A9VvXnsRt/GJgpLcZe2yjk0idBXmn0tGsTivVBzI1puB7QDGxtDb+XDnJDqnwyFg8KcBHY4EvfgLSV7kki2M74D/udG4TLuwfBPMpyaw7m9WVG+prEC/+yd1OD8oakV1/Q414GljgGiG1YQpMsrlOyZF6RuS9iTZn5CzwsQ0QyBqqLPD3QQDcDfbCz37j5DZlH2ZPDH693o6fMKKjMofks+TYbgeC4ArZslSWJRodA+m442NUx2dUNdHngIyAxtHdqhp6jrHQlF15fEH9vTiA8pRaCaCCrH9ifxakrbKSmRS2xXfvPmHCfLaSQK74Vp8aPq9nkquZhnuTm4WTUIpvhzbhVuXs+SMEm51T7mvOS8F/OU5CwnjzICV/Si05XjbVl3uDR9Z345s495PuUxdLrMzIiA/2qtzz8jgOo="
+  },
   {
    "version": "0.3.222",
    "date": "2026-12-19T10:31:22.514Z",
