@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.235",
- "generatedAt": "2026-12-22T22:35:27.933Z",
+ "latest": "0.3.236",
+ "generatedAt": "2026-12-22T23:06:34.213Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.236",
+   "date": "2026-12-22T23:06:34.213Z",
+   "file": "hydra-0.3.236.hydraenc",
+   "size": 1047070,
+   "sha256": "e08854dbf2858ae79284bcea8ad456dc729076bb30b1db90d636fa0f489a666e",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.236/hydra-0.3.236.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCnWre6iwn0xPxv+VsUsQEgKFFnQtXa9xJbyn1yZrSVclAA9CQBKJ8uqDjEZqORCnW1TFB6D33mgdbTXs49H7inL7IPScHSZmA0Uu/BmnctbTK3qyEN4KzTdRaUyoHcFgJ7UMfGrUs9VX/c0iVP6dNb2NSpgDJwVYnu15xMKN9Iw43M6QkVKPLNOa+cyyZ5k+SLFsMpIk1dROEv5peumILdteUWsBiuY4MQJvJQ5KLe1qvMBhOMwhip37gF+e5WYl/4Feyow="
+  },
   {
    "version": "0.3.235",
    "date": "2026-12-22T22:35:27.933Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.173/hydra-0.3.173.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCpoWcDWWiyMFur/h4fhDugPnZrh0R1B9ZgK164ON4KbHAA9CQIpt5UR/ZT3OZkUL8VNxRxHBU70F1ZxVf0swWX92kGeX06mjQwyHKYnZOODxrMjP89kY2LxY133hcMz5vHW30jS3a2zRtFaBqDJquUGVQ0TP5vqAkqmJVKUyyQbkvupEEjwX72rBalIj8x6Xs+vBXXgHMRszclv8DDI1LedfRGAp"
-  },
-  {
-   "version": "0.3.172",
-   "date": "2026-12-08T00:01:34.058Z",
-   "file": "hydra-0.3.172.hydraenc",
-   "size": 924846,
-   "sha256": "027c8d511459952614fbd72104ef40a34293dccb426ceb9c9736c4b80ee3f903",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.172/hydra-0.3.172.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCgA3pOKRayGt2CL+V/MMQic8WsUErElQTaxi/geP4VqoAA9CQNJx4vt6q+BnJdD4OmKheV1/heaQ4GT4O1lKNMfyWi0yAgC+nmlaqmmA/QLllFOV5KYI4pPalLsP5HatClXPLlISseGkzLD7CSwXc4fvKXzL2TBK+tofkcaeaod0ACi0FIkJQd1XXPWjl2R26I4uldki1+3IexgDHrA52eBsreapsq/nIv2764ONzcNSmf3Vl7ZQeiDcvKyVen31Ig5x5SM="
   }
  ]
 }
