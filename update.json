@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.229",
- "generatedAt": "2026-12-22T14:25:18.480Z",
+ "latest": "0.3.230",
+ "generatedAt": "2026-12-22T14:34:42.246Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.230",
+   "date": "2026-12-22T14:34:42.246Z",
+   "file": "hydra-0.3.230.hydraenc",
+   "size": 1039630,
+   "sha256": "a3d97ad5402887cfc6d9fa315d730729c449ccf092bc614f127b7d61cfd4a50c",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.230/hydra-0.3.230.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCol7GUhjpmi5npd+ln1D+pMYBhBcGdOKtqMuVwhT5WD3AA9CQDJm22hkVbol/nxH0mHNbotknPFdNhfXNPEUUrsBlP9QZ2XNq6Df++UQ1GsWAauF3uI8do7VrDLMR2xZ5EmMvzoF/oX67KTtlhk/HVCHnS7I+qsQgCsft21cEyV1x/v9ixffKI7gs6nL/1a6nqUOkiUp2rXbf3WCPi7Z9f+uWmuE"
+  },
   {
    "version": "0.3.229",
    "date": "2026-12-22T14:25:18.480Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.165/hydra-0.3.165.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCmyHbxOmsuYnAgVxrQ4X37JnPvvh3Eu8VyfoQLizkagPAA9CQKqTKM4VmnOwo11MbB7EnT5Tjg+fZ9MwdZwwws2GxL04sm+mZfStEOB7RG4BK4LoLtiyulTluvW56lHJ4ktJVmrZMCemgIS1QmZX25iHtyO5vUQStKe1npjlnPDlurh3KyNr6PG1WN/FiapFqqCnggKtdEqSkO481MRbiOTqv/aqYoFPUFkVeQCSpMPsdnAbk+wWXTStmuGZ/VUFTu0ZsvE9jywHulcDyn+4O3OQo3BsU08fjdjZRfOqsq8gacpfT9uHArO5OUvD1TQ/sXJgMAQ="
-  },
-  {
-   "version": "0.3.164",
-   "date": "2026-12-02T22:41:40.248Z",
-   "file": "hydra-0.3.164.hydraenc",
-   "size": 906958,
-   "sha256": "78bb6f7956ee711878032da0e7640e794621c8646aba5a2ac8fcc6c4f02455b0",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.164/hydra-0.3.164.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCiJd7rXVdy4PXU1yAhwagzPXVSmoP3lUvY1hIucNWzRiAA9CQB6lmUrnD0mIqC2Q111KwgQR+1a+Mst5ybHPGZiAT7eHNZ60hEDIVDRFXSlP9vpqqHUoW/vm+6kpizMOxhK+NyAaMuzka76b0hgc35eKdGHoGAPf710Xm1aUDRNL1RRaQ+E5FYXXqACCEWGFla5cptbQa88mnE1g1YvgEX6wDznN69XrovliduBPNbabqH3HdilmAWzR2nlAhBJDl2GvZzVMlS+1kqed4/QS/Cw1SonWT6hmQUdYgSgyHV7HqPSIrsOOFG5iyP081GmGiSxTlSc="
   }
  ]
 }
