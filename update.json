@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.232",
- "generatedAt": "2026-12-22T20:15:52.123Z",
+ "latest": "0.3.233",
+ "generatedAt": "2026-12-22T21:47:34.889Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.233",
+   "date": "2026-12-22T21:47:34.889Z",
+   "file": "hydra-0.3.233.hydraenc",
+   "size": 1041454,
+   "sha256": "ccf8d5bd343fc2b3b4680483ea0b37fc9f23e4ff620c0cdeaac49a2233ba37b4",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.233/hydra-0.3.233.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCmSNlB0yUI2lPuxXkKBRae9528uZqz4gafsglBmC5uxWAA9CQL1aPCW1RCpiONoNMWb6q8VIIiKTv+9KHg38LznZa3MgIv1nFuQnUKlPOK/EqieOQg+FuEAm+IvzLnbWGGvM1iyNdfzANNE1gLHL7mFIUJDFg8F/MjXnHltvA4g4KKlVN3CW1GYrzTk5Ck/TBHFGZBR5tpKJmV2XzT0zvGpfGqS5fWcKJCsK47jnjLn3sY7LmPUzsj3nU/nSHRWI9fJwgZx/0uXU1etre8rgGIitjc0STb4EGAkSAYQjr/SykEAG1b1NJQawLncJvzdj9P8Mwkjqj7UiXTF5P4U9ZQQKncua/7bmoaTW+Kbh4evxrjETH0HgZOetayEQhsu6VfwzBQSmy+FULehu3Jjy0bQpejFrOAWIo9RVvtUvW96VOVgNCM3q0JAmuhXzevsVbUA3BU6Z1OLhEGiomh8P6XmHKRJ3+a1J8fScxjHpRmktyGrlvq6o1KANNCRBGJAPPPVuhGLSufQUNmXU4YWNge86RxFKtwhjKdgdUlNKeA0Upv/HY65P7KMsqkP+ssMW9mVa/DhuW0KnVN9Gn6lzM/4QFOF4ugvOTlCoKJ4Mr6TIjgIMvU0e+mqMUQN8JfK6V44mdsXnyM8g1rS/+blaG3LAYlSKV7kAz4gnh5r9iIckSCIuM3wYcHh+Sn1V5wyYodwInQUTabtm64dwZhJHir/WcnM6iC91IZ3Qujzo9LAwTRfgpuzBFkUAHeaexbdmJIGcg9mwaC7r5UBov2dlnaL+cEl9uVQ0F816oCC1Itvl3mzSJ+sBUmpLqPpmQ/SQrxFrB/jLwnQRHFlICJYyZnP3riewPrqYoOEhJACJJhb3sO1iPUGJ1/yqbukab/FzoB5H2nv6lSauTXyhi3PkgRaUiloIBjhwPBfThenaI9776NDUkA=="
+  },
   {
    "version": "0.3.232",
    "date": "2026-12-22T20:15:52.123Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.169/hydra-0.3.169.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxChpM7EqdeIo8PWB3MhxaIZmSJcRUd7nyKu2pWdDlmkdUAA9CQLEUpYLi08Yk5mAnb/pc6ujcNRLHnwu3Ed91YU9Mgr8oAYkWb6GUchhu0BN3ALCpxoSqyYt5ZcV/a78LBiwT4metsKud2/949+z/KZRsFRTMALvkbR5yQZPrRMyNrhy9wERevE8IDTnhVJx0J+fyOF3HfAQHWKmJ/c3VPU7yfmW9YVBbd8374TNSfa+NReBmRMGfkE6Gt+VU7j5Kgo1LiZAfvTK8t5BIZOxL+kob75ftPmk/RMnQUwI+vBzf715g5oB7JExbSGKXdnAB1BX7e8UwlMmzGgjVE2+LDRT1nmVJ"
-  },
-  {
-   "version": "0.3.167",
-   "date": "2026-12-03T11:56:10.022Z",
-   "file": "hydra-0.3.167.hydraenc",
-   "size": 911630,
-   "sha256": "16971f2c7177b134d8a08db56f337be1adbd8edec59d580de903a1ebb74da9d7",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.167/hydra-0.3.167.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCvwNGDqUsyhE4XmD8jnCC/TNP8r+pIMs5xXUrhrzX6M7AA9CQKMVXv7vVgEUmHzz3CE54ZenbcXTqu210o1O7hPbhmLbugP/rlMkWMvpwagBUbzmyYKnszJECIsakaaJi9O3Chy5QPsUqke8nrNQ1+7wRYWDqmUMPmz/ooR0LmDFbY5NMfh8RGUQCWiis1H0LkcFyKbTWuCbGzlyuAxmDE62ZUQeQi2KD5jhtBxbhF23HZYlhE6iEqkhGqPRaDTXHDylXJk="
   }
  ]
 }
