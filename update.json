@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.243",
- "generatedAt": "2026-12-23T13:36:19.246Z",
+ "latest": "0.3.244",
+ "generatedAt": "2026-12-23T15:02:25.778Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.244",
+   "date": "2026-12-23T15:02:25.778Z",
+   "file": "hydra-0.3.244.hydraenc",
+   "size": 1048398,
+   "sha256": "3e70f865f7c6e5958146a577712f3e4b3867f8744b46bf5cb706368ef73f14d4",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.244/hydra-0.3.244.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCjB9AWf6GvkHhz+xo4mIaXvcJBczzpJICRZAZWRORNLhAA9CQN7XlLqYKRze10c4Me8il1OffwbgnpAY4KMbLllbHJzNd7UgAGDO/Ms0F2jtKMvGgDdpe9Ka+f+w91nHX5i0pZA2c03woLc4g3I8J6/vGAyi9/7ghlb3Rqv2NABMmly3OR4iCE2NuDyMdLoqiYubhqnRVa9yfFUdNnQzzBXWp1Wr"
+  },
   {
    "version": "0.3.243",
    "date": "2026-12-23T13:36:19.246Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.181/hydra-0.3.181.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCvqZQlD+TsR2kSRUGR27YDfprbozifh8UkhbihIjHQbCAA9CQOFIukBluJhHod8xUwfdwx47+0fmk3o+Sbb+opHcnBPEWIz9TPXIiJMHbaRloW192yrMf6z+yMhyxctKmMTL4vch5HdE70rRz/y4YTMlNuCAhXhpGyGbuujcwkz2pQBuG26vpxAsolkApui2yGZRwMjV3nklWViudyGftjy4Dv7gVXDWcEsHYuxG3VaNmsBG3g=="
-  },
-  {
-   "version": "0.3.180",
-   "date": "2026-12-09T13:46:03.473Z",
-   "file": "hydra-0.3.180.hydraenc",
-   "size": 932446,
-   "sha256": "404ed71b6978e6a31d66f01e8549f0831b5b4c68564f7de0091f979d270c1d65",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.180/hydra-0.3.180.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCpBJy/6VkHZEZ+SjvajEADCYNcNTFCozmcj6KHqswbpHAA9CQGVOVMRaUN6P5wkbhVpKqUp8zjcmTUau2StFqClb3skIDunKDgo7motMrObapDYks6cocJInvVTBLFptu7owQKcY8mcK2mS9ybEx3p4kfP715H7mLpW5L/ffaI/++fsYmgi1iCKpZrJSg+WEAQq+dlAcGxH6m1smY5TOxKdhl6AiPytCXXveiiu6dZlsUGDmyM7aeHxIp7jplxrXr8vm2akMwLK7WAQD0IFEyltrXofue7i30UEu8D5KiWddFaAwubfh3dwXWoeIT5vvtD7uCQmj98+rJ5E0CPiWL5w2hoI2Vzpt0I7U5BQEa9sWt0pYR8spB6c40hzFtZZXjCA33PQ="
   }
  ]
 }
