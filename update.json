@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.241",
- "generatedAt": "2026-12-23T13:22:35.630Z",
+ "latest": "0.3.242",
+ "generatedAt": "2026-12-23T13:31:18.195Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.242",
+   "date": "2026-12-23T13:31:18.195Z",
+   "file": "hydra-0.3.242.hydraenc",
+   "size": 1048254,
+   "sha256": "8d6b9e0ec30b33d0e8cbe8623337d9d225ca9b75a3de17e8406c2bdf95661851",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.242/hydra-0.3.242.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCm3i4bmoIZECJdIDsz13P+kPmyGdueewZSDk8eM1tO0DAA9CQJN9Tfh45OQUxQPt8+lDrHWzOHjBc6kfkHx/UqhTzSUXz49MGus1c/6ew6uBIAu5Pq8jYUY72ElJEkj04njs1RRmG20z+fNNcFQo4BvxrRtnNRQ9YvGaGrbcUMlFHh6EVpGJU5NNaeXSe0t7o4ngKeq+ERSv7GbCPEEvQ4PpntEDAVfi5BjwcJE0paKQYbTCew=="
+  },
   {
    "version": "0.3.241",
    "date": "2026-12-23T13:22:35.630Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.179/hydra-0.3.179.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCqoJvhpwOFQZXunidCRdvJQywYNl/CelSe/R92oNnUUHAA9CQD3laOFGzZD/Rmz50e1TqqwBKu4KMa+iMTSDmn7g8+eXmfrSO9M2Ijz9EG3tKUoihcXj9aZ2fhYGVwHgJktaG2vEkYY8TnqkCKxXBG7MUVy9rm1nUbGzwg7uc1DEj7NthODPNHdSEqWSxpNMG4VS3Uw28RoAW0CAvoQzVKrYCK7NKkbaAzr5CmAPDS44v2v531jsyKfPwBniCIQTWmiy5LM="
-  },
-  {
-   "version": "0.3.178",
-   "date": "2026-12-09T10:02:19.494Z",
-   "file": "hydra-0.3.178.hydraenc",
-   "size": 930718,
-   "sha256": "93d2762d469ccae3a07a4d9c8bc359444eca82464654241ac52c652b2e3221c9",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.178/hydra-0.3.178.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCstA/+kxP5+l0uhdSG2IFKuPVrDhSVCtVva46Jjgbc4/AA9CQEudekBCWZgDN8uFLwFJ4OucYsEOy7WwbvRLCc2ofFYyLWiMA+Qtxs4scixmJuYDFeAJuEcN9EdRumXBDv/SkxG2q7P8zxP7j/SCrA1NZ2+LYgNCxMbZANh8J+8WsaD2rNbbqcokGEwmoBpXAE6CEwXpPZCw0IgI8UUaEFlW3JQ/"
   }
  ]
 }
