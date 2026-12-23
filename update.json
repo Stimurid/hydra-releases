@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.242",
- "generatedAt": "2026-12-23T13:31:18.195Z",
+ "latest": "0.3.243",
+ "generatedAt": "2026-12-23T13:36:19.246Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.243",
+   "date": "2026-12-23T13:36:19.246Z",
+   "file": "hydra-0.3.243.hydraenc",
+   "size": 1048382,
+   "sha256": "3a7a08e7522c237ab5e4945c695cad92904c2e7acf7f8cc99811ac132cbb0566",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.243/hydra-0.3.243.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCnC9xnVPwudUmzcJWS6Q5TjX6ua4UQmdMaAoVz0sXlI5AA9CQAu8UUXaVId0/qn7jtZ7YGitjJbdeZlWWLlbQzxQj5xMv1zq2nQr8dcBYjyFZfbHcxRsFQ8BtcBFH6gAqLb8CmkEP9xD+bxgeoqYwkq9OBMsmpVdOr9r7wZMDHWk8N1sfihVnqN0TRIhYXNqUXFkoXA="
+  },
   {
    "version": "0.3.242",
    "date": "2026-12-23T13:31:18.195Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.180/hydra-0.3.180.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCpBJy/6VkHZEZ+SjvajEADCYNcNTFCozmcj6KHqswbpHAA9CQGVOVMRaUN6P5wkbhVpKqUp8zjcmTUau2StFqClb3skIDunKDgo7motMrObapDYks6cocJInvVTBLFptu7owQKcY8mcK2mS9ybEx3p4kfP715H7mLpW5L/ffaI/++fsYmgi1iCKpZrJSg+WEAQq+dlAcGxH6m1smY5TOxKdhl6AiPytCXXveiiu6dZlsUGDmyM7aeHxIp7jplxrXr8vm2akMwLK7WAQD0IFEyltrXofue7i30UEu8D5KiWddFaAwubfh3dwXWoeIT5vvtD7uCQmj98+rJ5E0CPiWL5w2hoI2Vzpt0I7U5BQEa9sWt0pYR8spB6c40hzFtZZXjCA33PQ="
-  },
-  {
-   "version": "0.3.179",
-   "date": "2026-12-09T13:01:38.516Z",
-   "file": "hydra-0.3.179.hydraenc",
-   "size": 931774,
-   "sha256": "cb1f5aa611c852539e6835268ff76cf91c6cb2dfca8a2b4ee60491e82dad96d7",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.179/hydra-0.3.179.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCqoJvhpwOFQZXunidCRdvJQywYNl/CelSe/R92oNnUUHAA9CQD3laOFGzZD/Rmz50e1TqqwBKu4KMa+iMTSDmn7g8+eXmfrSO9M2Ijz9EG3tKUoihcXj9aZ2fhYGVwHgJktaG2vEkYY8TnqkCKxXBG7MUVy9rm1nUbGzwg7uc1DEj7NthODPNHdSEqWSxpNMG4VS3Uw28RoAW0CAvoQzVKrYCK7NKkbaAzr5CmAPDS44v2v531jsyKfPwBniCIQTWmiy5LM="
   }
  ]
 }
