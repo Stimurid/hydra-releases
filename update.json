@@ -1,13 +1,13 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.250",
- "generatedAt": "2026-12-25T21:12:04.410Z",
+ "latest": "0.3.251",
+ "generatedAt": "2026-12-25T21:22:49.131Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
  "format": "HYDRAENC1: PBKDF2-SHA256 + AES-256-CBC + HMAC-SHA256 around a HYDRAPKG1 gzip container; see install.ps1",
- "files": 222,
+ "files": 224,
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.251",
+   "date": "2026-12-25T21:22:49.131Z",
+   "file": "hydra-0.3.251.hydraenc",
+   "size": 1073502,
+   "sha256": "888cd52928d4f8902ef820fa2bbd2f0868b348a9adf36eaed561ad68d196e089",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.251/hydra-0.3.251.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxClRnKSbW0fYdTyRFk0FmtN/vm81pK32ok5hdrqqb/0V9AA9CQBOhp+ToR7xHCyyFYRdOosXQwEDwKDNqe5/ViCmyVdM5zOIIlRdQt9axp/KmdMXq8klI7Cy1TjkU6yQ+GFi8i/G8hONlIKjtKXTTPkNCduSBYBDJpaEns1qnVcuJoYBPU3DrgNfAPTgfQ7daE4cG28uhmmGeEqpBCLHEpq89fCJnhEB9Q61h7cadWvaghjcmXAYolh7iCS+UPagJHSAO9GuD0znvciqCd9gvdrnfUYmXkeWM5HhvMdv1otW8Uk2MZA=="
+  },
   {
    "version": "0.3.250",
    "date": "2026-12-25T21:12:04.410Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.188/hydra-0.3.188.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxChodLMp0QUwBvPxfUnXTY3AB3H68cEPmMXRWWHQRFQqaAA9CQI9ziG3gcFKdGuvOJ3jY8eZqWBK+q+GoIo0M3Swrh/c/vp4PhHUYHaS5Q3J3KKXf+CH1Z+QjJIhFz/Xfc3IiXB+L3TxdfymKyTujVdyWUEoIHwEWOcBBcFCE+dQheLuaOw=="
-  },
-  {
-   "version": "0.3.187",
-   "date": "2026-12-09T21:22:04.689Z",
-   "file": "hydra-0.3.187.hydraenc",
-   "size": 936046,
-   "sha256": "b5b82c74301d8778b52805fce820d542f2afea43d571550aa9fbb5ee35feff3f",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.187/hydra-0.3.187.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCjunskH3rj0CDGJrRjRoY22qDaLdHCufPUE2d5Bz+W+XAA9CQJP2zU1PzmhTB5GaOdAgXS6oJNXzWbOpu6kRA8piytJ0998akXbxHQVlVtnPACqJFZZiPoUXMNtPkPcxVl5wJPwJ8kwdFMHjd1FVKEzDzAJFrvTfju8JAbS8Ou2zlzhVYQ=="
   }
  ]
 }
