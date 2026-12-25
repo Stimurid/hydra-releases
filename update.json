@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.256",
- "generatedAt": "2026-12-25T22:06:39.199Z",
+ "latest": "0.3.257",
+ "generatedAt": "2026-12-25T22:09:57.071Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.257",
+   "date": "2026-12-25T22:09:57.071Z",
+   "file": "hydra-0.3.257.hydraenc",
+   "size": 1077806,
+   "sha256": "31ff5bdc1eda077c5c91f37ea7a202bbc78f97ddd5188a338dd9d22425805b34",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.257/hydra-0.3.257.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCk2NmLeZVDItawglK1h3nmJds/yPVmWQUHtvfpaKaY26AA9CQJtrxQipbRPs2pTvY8I5zQXfs3hNPwoAD+It09k5+0TYke8deGOSuJdALHy81sIg3vhXr/oJHwO1NlyBV2pXH6yP+IK8xmuPi4PPv1wpBBGSALkILavnsmkdY52lAOqIaaMeTUm0VOaLg79ABK2w3hI2JBmiVbe1f9eXEKTllfDClM691bo2wt4dKHawCxd1KlJmnjuRiynXgoAsQJeiBosKq+UPugJyMQaCuzaQYfCKdPVA/qo/fYW8djACitkhMKQz1mJJV4A4r9o8JPXXfeU="
+  },
   {
    "version": "0.3.256",
    "date": "2026-12-25T22:06:39.199Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.194/hydra-0.3.194.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCoMpSzC31orwZe2hc0iz5628vAmbIlTDhImmmsXgGSylAA9CQCJOj1C8c0oN7C9htWqG8KE7/rCINcEHCZl5uTwuXPj2LJDU/qP9N0qte7/icg9AnkNp3OCSoAHZgHrnN+2D3haINJC9O3oDnqlQxcU7sH29t2VHJsBkGJoqqGXyLvSlsg=="
-  },
-  {
-   "version": "0.3.193",
-   "date": "2026-12-11T18:06:09.967Z",
-   "file": "hydra-0.3.193.hydraenc",
-   "size": 941790,
-   "sha256": "f63559fdf16186e85a0eb323433e2d3f60fb42b824144022674b28bd614e6416",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.193/hydra-0.3.193.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxChulBKu38vJRqtnoB7Cu0YIQOB95Vs6zGPAs4hNZT7Q2AA9CQK/g0I2gghZkP2wF1lrgB6mDXZh3vivJHvW8gnaOtz0W5HiW4XaPw9CIyH1TqC9r6rsOb5N5ghFeQ3NQnUqmgIJKHrVKt0Iu8DuX/mdMfu6QDbiFhd1aq7n1x2S8Hxj3V8ISCImnvWHpWDNiq/HFjuHR63hNaIDKLbAnEguHLtbksGwaJXPB7UFBHSUeHjnXxxh6FgcBwRGTEKEvR4t3Av0H4/RzvrZ9a28/hOsfnDgTFSkqNtKbfZXGMH98wgI/6YGLYsIK4n5Ci7WSmyGworDb4J8kQK4Xa2tR8zXyZ2B6O5s0fSaNoP2RI+QZzQPMA1sL9xKYPmv1nb0JLaRUkSc="
   }
  ]
 }
