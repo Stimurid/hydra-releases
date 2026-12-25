@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.262",
- "generatedAt": "2026-12-25T22:57:58.081Z",
+ "latest": "0.3.263",
+ "generatedAt": "2026-12-25T23:24:23.263Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -11,19 +11,29 @@
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
-   "hash": "4e099a80483dbaeda980e48c2f6d81d4ca6b9b9e16b54a68c0305caa3b6e96ee",
-   "file": "hydra-graph-4e099a80.hydraenc",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.250/hydra-graph-4e099a80.hydraenc",
-   "size": 1301422,
-   "sha256": "b7a80eca6ed993f8b9a3b1ad5a18f08b580d6415ae006e62b30ce1c6076e0a65",
+   "hash": "666b8f18a232f6170e5832d8d8afa934c6b6b7faca4fcc8006dc4c3107af6072",
+   "file": "hydra-graph-666b8f18.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.263/hydra-graph-666b8f18.hydraenc",
+   "size": 1301582,
+   "sha256": "ba08ec7e775e9dc4f12e881cbfb97da3ea227c811f18081191a293181a1921d2",
    "encrypted": true,
-   "release": "v0.3.250",
-   "date": "2026-12-25T21:12:04.410Z",
-   "plainSize": 18425369,
+   "release": "v0.3.263",
+   "date": "2026-12-25T23:24:23.263Z",
+   "plainSize": 18427390,
    "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
  },
  "versions": [
+  {
+   "version": "0.3.263",
+   "date": "2026-12-25T23:24:23.263Z",
+   "file": "hydra-0.3.263.hydraenc",
+   "size": 1080382,
+   "sha256": "d55322962c56344c80e74cf443a27d24dccc59e99140d64418bb280a1d854174",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.263/hydra-0.3.263.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCkvPRNGI4QMHhU+FIL9o2NMxksgTFdnRUEgRc93dBFbSAA9CQLJJN8McyX6cHon9H0F8ucVm6uJcgSZgcla4yulqKky9HJ1V1HRY8eFFqZWSktG7Jzfc/t6aPwAQBjV3RDQPCjzcM1I7AnyGwKcin2oAZkol9DwFQBccUjsD8i8+PUZk3ZJ6N+SWHTPBFL7FPSli0lgzgNyYtuye/wqCbEd6kAluLIsV9133BXSHzx7hpXaLSLJB9APM+IoYLmWEgBWXfsGDm2pFtJQ0NH8bP42Z/i2U9xbgwB3WgGNOmJm3LqTnqw=="
+  },
   {
    "version": "0.3.262",
    "date": "2026-12-25T22:57:58.081Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.199/hydra-0.3.199.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCvOei0wmlkqgs4erAqwI3PYftg14h84Gn8ZV39UcyUlLAA9CQHM/ptD+l68o5G6mkbSc9IPH5fqKnAgxbmdxP05FkmQp5vC3HtjnpgSxBprWwoRKQpbQYOGCywB4TiWSh/r452u0j7THdX0i43Jo/K7t0nxiqmZr87SCSlKGIpI9MFeEUxEs1VUja7r3uC/qQdE/Dq+b8OOWkK7r7AWAVMgcqac0pQ37RWjFpTyMV0QZhmBwyPbAbLU/Qh11slbbN5B2mKL3CHxTWJi4w3GO8MAqqrjL9dLulF1wIYZbXi3P++dsLg+WQ2YTVOfgJj44Xfpr7ShxWjdEucQ1HvWY037pqFUnlspnXOoSVx1RDyTWZmN2PTVQNPqm4nsdLqGJu3Nm9UZidXuFDC4o3YKzsn9ncfF9ugBA5LfTXxM2qMJ9dB/EvNwytoarV6+JvGx4EBr63nsFtp/vZ/eHgxB6hzRvjGjxVheobH5p+UjkX2804KENQg=="
-  },
-  {
-   "version": "0.3.198",
-   "date": "2026-12-13T20:34:01.063Z",
-   "file": "hydra-0.3.198.hydraenc",
-   "size": 966318,
-   "sha256": "447b5c98a9bd950a4db863279556fb06de2849e4f51313bac3fa2e8b528b6c8a",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.198/hydra-0.3.198.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCt64m1R7OmRqF+ou5vcO6xyjjeNAwqitB2rV7G/maDMyAA9CQL2vAxWUu1z8PuogKGLaHvFBJM9xwQVrhCZf13y+MJtUKZFTc+5T3YAS1JF7tXz4TUR7bpilu48GDho6m5slhUjWY4qkG1LVQhIP4Ih3JmKLqZabUTrT5UXwflIz3byFSBVpcj6iWtzCwnLtcnP0hldRGYCA8QRrlbCEPVSVAoxD4u3p6j7KwBRXofERgH04xxcslH1w8Vqz4tsA/sSdIacCg/BxiHrCvnxNsOo8RUGcDd7ZRGXibE8m6WGJ+aLYZpH90DM6nvwvxmMfrs127Aeq0HddggZkdMT9W3BnM6hyySFYHcDAkIwY95O9fNqSM0SS4GQhJPMFphmCxqsCD+Hm5ud1lsbwT2QCO3dAJ/wS0CqDM0eGOFjs5JW5wpPWhMUKBlPHLYR0CYGX67w20q1IiV3RBCUWHpBxKHU/z80hmf2kjgJaVPS/o5m6AHmrOS5J94g2Pkvp1BpuyKKzm4W0e7H6VmSRZt2+ITCK9HTpniWL56if6TAVz13SJrDOrTZ9e633AHriP34X1zY92OSqOITVAQvuTPzCQkBDWRDRB5sbqWx8BnUjX/zky1S1bog3GT8362DAVY6ePa1l+Wn68xHnqadYtv+UWC+V+YFqQ6cMfvsONLLvpQTx0QRV0sodlMNUxX4+lJqxK1wC8aa9sSmtZL+xwF4sFJq3XwqhJNpw9umFiNZfOuTgWY7U/vBTBcR/xh/+CKe/OX6+Xvh2aPhLFrFvPfcQipzdY98dFyrOMu8/gyoxMJgfWxZ4UTHLtdGYrHjNFqQXK6pA8sY7x0aApLhuGwNIQN/3n7xr2+nK0KqXB7ybquNZXaX3mikTxvCFu4CKM0rhAHy6jERBQAQWhfJOX0TtzcHu2qLIsXwuk+L5MLms9mKqnVPfFA=="
   }
  ]
 }
