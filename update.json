@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.268",
- "generatedAt": "2026-12-26T13:15:02.083Z",
+ "latest": "0.3.269",
+ "generatedAt": "2026-12-26T13:28:33.895Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.269",
+   "date": "2026-12-26T13:28:33.895Z",
+   "file": "hydra-0.3.269.hydraenc",
+   "size": 1091166,
+   "sha256": "848800a4e236ebbc8f2346327bc3ca9e43e85eadc5e7f5e817cafd491fd3368e",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.269/hydra-0.3.269.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCuOJbXveX7rgmF9QK2ngb3SKGTg16RO3MjTMiWQSZKSrAA9CQG05lWT0lAkuF6Md3Rc9Oi5R3IS6INmvettZD+jP8/1uBDmWeaJ8l9B++21pjGTN3iPvQJf0uAgNswWYk7+pwHTn82j/iHcc/5K5TnUiLyvTxlTJiRyHQemWSxDsJkQ2Ndwa27hqRKv70m6pVfR24UhvpHldJxtd5AWO+qcmPLF5mga1Xll/0udCuqAMUa7u/w=="
+  },
   {
    "version": "0.3.268",
    "date": "2026-12-26T13:15:02.083Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.208/hydra-0.3.208.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCmUfYYiZDuXJs/iJAswJyVh49OgStFELog5050717lWpAA9CQHoRKwPYBojyB5wzA7pMTbkbcW3DOVwZ402hVGohAmYlsaEmArDmwedEklPw0cbs0mp96bmucIECcw9i3HZ/YnMtOjnVVg115/9KoHMGFY0miHTdiWL8aWuT8ybWsLoldVeI2S0yBxSJqx0QL/qzrw4QPNhPNDM3A/jhaOg9zN43"
-  },
-  {
-   "version": "0.3.207",
-   "date": "2026-12-16T14:09:38.447Z",
-   "file": "hydra-0.3.207.hydraenc",
-   "size": 1020174,
-   "sha256": "d264064a1512ba0cff16bfdcac12e352f0b81be353ce04effa12128dfc959004",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.207/hydra-0.3.207.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCs+vYeIeRrbga6Bi+3NR6x8NdbWjww8nZce7dWRcyjQHAA9CQEgvXb1yh3PZRWflmrJV+ctF1DQ/Biy85JtgOn7lXtvbo8t3lQNk0tNgV+GdOozu7CJgO1VQo8OdwIqk30VtTxH3FJvPyNEWLjHdZIbhg7dF/JnxjlWh6fMp8nTm5G8cHJxayNppWsH1p3Hl7BSqEsS0ArziPel4jAej9iDQ8gfKZQST58smz8r0U9UgdUqU7nKKXp5dE8OaqLTbzJE0R8wtUCPKYDdiRuf0DxKbSdCY+kbTNcmKWWTgQQChnLG3fEH3ontKT6gs06FkfvGuD7KMYp2IwjbNYzkghVWCR28WHtR1UFbuTUziJHszJBLJtlv1GVm9sisHjvGzFFjbo529ZjwCx/G57+FI9KlrCBAuIfv8yizDNXJJa4cFVEZXzwktmpS7ctmFhf9QafJl4/4BRg7/hSIYgJ763oblx/K6vwp/wejyq7gPZfHNS89nZyyyoRQCJ0AiFrmuWt/NNrC5eMlVO2hv29zlcghB0qQhwKxiS1oUuMv3mUhTErfw4aEdyKoBakMc9RCaE6PUlUvXD8Xwb4LQSHqmiVEn5jc2ycWDw3k9ZyrEoODqpiYiG6Cfq2WlyLgXedByHJbtqcClxpvFYfqOMVNhOoJtTG1zYixfRog9S4mOpDRjJbefbQos20FIvo3pHCm8907IqHoJgp+5LX+02mpxZXKRjicX9PJc42EGVMiaaZc69YBcnaNKc6JYskwms8lgwjzi/aimfOSAp+3BpbQff856UJgK8YGbAUZAi0YSVSq6+Z3fyAVF8PUauOYeUqbfx3oFnwRP6QGMW02EaV2ryxdVv79xNfkSXBKvsTmV1suNAjI4BsVDwtmuH0UuMinCU/PwOtk54LwUWz3LK8atyWaQxUYvWSP16SrsA0B3wvkfPxb89w=="
   }
  ]
 }
