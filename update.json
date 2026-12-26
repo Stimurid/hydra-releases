@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.269",
- "generatedAt": "2026-12-26T13:28:33.895Z",
+ "latest": "0.3.270",
+ "generatedAt": "2026-12-26T13:36:57.415Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.270",
+   "date": "2026-12-26T13:36:57.415Z",
+   "file": "hydra-0.3.270.hydraenc",
+   "size": 1091614,
+   "sha256": "b4f0558959a428df625abd8598ad294ee5fa3184acf0f86a3a40fe9b26df4772",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.270/hydra-0.3.270.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCruPELcP3yYgDf2OTuvd2wpSIRkXcOKr6ggJacS2cE7WAA9CQCngEjOlvRX6AiCNKL0pzjbiVGdN8MYHUPEl7pBaDo5N7FZ2k+nHvsr2qDG7X9yVbHEa5fXbbI/Nh2Eo7ZWKlHu2ZPhR9yKPQsWuntGWq7DlPF0tj+dq1BsazJd7xWlSr2W6tpax7vYSv5DJIQccYuiDd9HTr3M945MJBXle+jCi"
+  },
   {
    "version": "0.3.269",
    "date": "2026-12-26T13:28:33.895Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.209/hydra-0.3.209.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCqJnJUbXKAG4E/RhngmY53irzU1yf3Zza5LynbnaBex/AA9CQFKgpboYZzb7wgSx9cUMfZETJ+owzEnqDY7izEL5rqdI+8o6PpZ6LzRbVzF7uQ0v9VBQm28c0LkCVlMZLmoOpcpbOFIwBtrBZQoAK4m7yCGvLZ7uyAALE5I7yjMu145rVJ6MhlT485V17h1r6iX42G3cTnDlLfV+WUk/Hxcn25DgRZoCqXYsgLAgBr4ifejubw=="
-  },
-  {
-   "version": "0.3.208",
-   "date": "2026-12-16T17:43:24.476Z",
-   "file": "hydra-0.3.208.hydraenc",
-   "size": 1021742,
-   "sha256": "4ef4c1d21cf4d90931c3532ea051cc9550aa245ed8fa0aa66dfacd644c3cdd3f",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.208/hydra-0.3.208.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCmUfYYiZDuXJs/iJAswJyVh49OgStFELog5050717lWpAA9CQHoRKwPYBojyB5wzA7pMTbkbcW3DOVwZ402hVGohAmYlsaEmArDmwedEklPw0cbs0mp96bmucIECcw9i3HZ/YnMtOjnVVg115/9KoHMGFY0miHTdiWL8aWuT8ybWsLoldVeI2S0yBxSJqx0QL/qzrw4QPNhPNDM3A/jhaOg9zN43"
   }
  ]
 }
