@@ -1,29 +1,39 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.267",
- "generatedAt": "2026-12-26T12:23:10.910Z",
+ "latest": "0.3.268",
+ "generatedAt": "2026-12-26T13:15:02.083Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
  "format": "HYDRAENC1: PBKDF2-SHA256 + AES-256-CBC + HMAC-SHA256 around a HYDRAPKG1 gzip container; see install.ps1",
- "files": 227,
+ "files": 229,
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
-   "hash": "3819937a6c5fc7b26e3ebafb0f3ac4164efe278b03535a392d20d476a043084b",
-   "file": "hydra-graph-3819937a.hydraenc",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.266/hydra-graph-3819937a.hydraenc",
-   "size": 1301630,
-   "sha256": "124235019760c4c0ced1b1e09ec13bd0c1d576daa4e97bdc3ff54215fbd5752b",
+   "hash": "7a1c95c9b7010829997f8bec1d0a5e3254c3ad9c41d3b3272a800f24732e7292",
+   "file": "hydra-graph-7a1c95c9.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.268/hydra-graph-7a1c95c9.hydraenc",
+   "size": 1302110,
+   "sha256": "cb9f665ca8cc902c39aba13e08f2343f8bd620e368f8fe79ca131312176e1888",
    "encrypted": true,
-   "release": "v0.3.266",
-   "date": "2026-12-26T11:59:44.347Z",
-   "plainSize": 18428398,
+   "release": "v0.3.268",
+   "date": "2026-12-26T13:15:02.083Z",
+   "plainSize": 18433272,
    "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
  },
  "versions": [
+  {
+   "version": "0.3.268",
+   "date": "2026-12-26T13:15:02.083Z",
+   "file": "hydra-0.3.268.hydraenc",
+   "size": 1091438,
+   "sha256": "55c67ad263948620f76618561dbcb52f2a2982204ad11751099da80adc594f62",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.268/hydra-0.3.268.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCqQlLT1qa2o7MykXGZ4hozw6hez+VNbTmYXOXey6ItDkAA9CQFtO7Uu9N8J3EYpKINJ4Z/Jqd0zizXjZq0ONg3Rs3vFqI8SoVGvO3tq5SV8lAC+jpHFi7WeuSMXT1pnuDr38sWegcO6dUDSzGI09QjTZ7NCX/ZtSLc9PkZ38x8QhsehPxo7p3y1Li/sEuJSb2VqOF1UNzta4WNvqsakiAWnEv33gcz7r6X4PK4ZTKDpX1Df+/qog3RqhEQAmiszaHAF2VFmHPc1+bUh7ef5I7VcjHy52MwI3XnddOQZZ3hV8KOZf6LChGEV0SIXNj2TCWS14O/YsbVdwzGKFtJ+SoBkZd58TEDKp21OSykvEUjeS/SJAgLo/KNxnPYVtSOmMe3HhmF3uh3fEm/DhnfCYLOHDZzdTVFs+LXWO0uiAg0UqtSDAP8AVsL2RlTbR21W/LS0GKmAoDNDnK0X85P0wuCd+gdPL5ur5RO7SmBP3MRMm7KOJK61I8G15CeQV/0Qpo/ukQQgqihPcKhqKErao8tb6ycFSF1x1VEsprF0gUTsgeuef3Vh3zxVTEfZ0m+7+nnRLMzs93cikAiZ9AkiFYqw2sFkqh2tJrqcaKeE8TPbrQQ6OZaYZfcmLRSG3hVxVmLKLhwy+A8bGGmzyv1nC08AP62izilZNIJFV7JbidL+mhqoViFZ1sSiwjARlOCUx00VrBUu+3/CRbZkaMum4iawTOb2KmarrZK/V2+fAU0PqVlem3nbAAMVCHrYnGgvDArmcFvh3h+eVh60pDvdzij3IpHTBQsMyCMEgL5LrNZCwVY+xHrDgbfMQVJ4A3QQs35Z3Yn8XQlN2LtYtyAwe8bpEI2ImskXoAcQYHS+riv7uuBAV7PyUcKTYKFW46A+bWIVAa67ggr/eem6C1jmSsmsgwPtHOK9URUG0ye+vlILrwTlkkEgYGeGvYSpVoP+/xurp9jR2aGStaULhpwmhNtV0TCfFf+kZ8yxlLQWIo5pVV8d0RKIyNgtinqVuXSfSbPO9pQXlURBJ+7SjUi7Mq+BizXqPMZOlbthBnmKG1J45ZGkORrxRr3JageP5UycsWhFu78ZqzcxPeS8JXDAWqrgy8kN8kN7i2ARP0+JQE71YzSErmkpJiKIVyiryYHoA89jaxeNDeVNKeI5xCVyjXfbx5AcE33RqP5dWKzMqlYqCh0TyWU7yth2ORxoN4Or4aygYkopURT1esqEsoTjkHR9WFwFhC+ARcuQ/53xT4NdEwfcqVIFKICl8Q2L7ups/Yg9mCsEGJ2ggJZym+EPLDFZQaBLvkLhOmYeBJkQatFIFo+LYCZC7USBd7eIT1cwelppnz9a2pNSrXStjDaZq6M0SAF8uRiaNs8/FJqsyU0WK0XeG47pfem22MGJcLkse30HLmv3WfhU0X0WJJpcC91f7a5zoafmrq3YEqHw/JLhHuBf+HuG+neICnlKz7rHXhjpwUVIjJB6/2R9UsDUa8n7aZeGIz8ZOaWHcNDTeYnrKq32+yLl+8G1UW+iu01ktzZlsVb0SOGdACWS+oS2AlWwrFkVqvYqvyQsslTdnCQlJC85aJoizDMM/g4gJavX5ko9SuwB2jikBL7KyzklBClFMb5IkaXGpxiDSIqqaghv9BQiVO4dDiK3d5gBU2WLS63n/+yvrXqTFAXAsaB0qRn6x3nJowJDALvX6eUfOmOfcOzszACDvYV7PB/fNAhVa/3WfWfq4GtmudxXJFrWmsRVYFnZdUO3gdQT4RsV69QonUOGJjr34SeIFEA1tna9+UzIMhcVwNhJLJEFcfgwvhrYqREFiT5n04tbAyG/75TKl31eUESel5BF/UApgOlRbJV/G8kmGZulDwlUvyDFmP60oJxaicI2yB+oPSt0vOQeDDpPSP1MAEQQfUdgLFp7D6wiCM1OJ/O4c5IQXZm20QJPUFqcqiVreGJYERHd8qQHynIbmMg0tqJj90atDZ7ko9q7I/XPK7GnmIPbmBNvBzhuSUgdB2Cxy9h1jIfMDxSjdCQ7R1g6ihzU4Ih2onNZqFQFxjh9xMHTYOk0dsRsMYWcT/vtu+ZzspMStEknEizxqejXzcng4br0ireA2+Lp5ooUkVW1da0a2axCMJ77H+vz09jtsSi4ieqz8LRIthf0Ay32+4rDbFdfneEx56gcL42qmooOcEE0oWCQj+vQgPgmtSjrMMuW5pBM+3oKG+2xB+8OnQTGoO5hzj81Dqz6NZ8gujbZtDwIhpBo2JUX6p9ZAP7Mazz5WcRIjemclvfEiQbeK8ayFkttdBwLzZ26BqF3EQWB3xIQAqrshdVjfAgpvp+ch8ARA6s5V6eZ5r4yX3lGrReVxxlXRlr1feMx1zP/jgZ5olJoJFKihmvxVe3PBMf1oDgdIQ34Ns0RUKMpapuPlhZG7tKKSzwVNAOWRoGVkyEZCapTTEeHY+JCVGv3ntBZ99uBqXwZ8BZU6+m1/SZDg4vI9MWmm5KSu9+wjWrNB4vnfcdUGxXO0PlzxA87xg+kHVpk0hAbUwPLybhtKG5QmSnqb6iPGybZRy9w5NYtkPJ4kBmSf/S8c5TQemSpiHIP0G3zhKvqbJ8crA5PhvY/XK226wFOvN0uStiNLGBXD+cem6V45Ip9bNLU8/zO9ZlklCdF1+v7awz3WcCkafsntIocHpBnPQCEnJCl+sKNEcY8="
+  },
   {
    "version": "0.3.267",
    "date": "2026-12-26T12:23:10.910Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.207/hydra-0.3.207.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCs+vYeIeRrbga6Bi+3NR6x8NdbWjww8nZce7dWRcyjQHAA9CQEgvXb1yh3PZRWflmrJV+ctF1DQ/Biy85JtgOn7lXtvbo8t3lQNk0tNgV+GdOozu7CJgO1VQo8OdwIqk30VtTxH3FJvPyNEWLjHdZIbhg7dF/JnxjlWh6fMp8nTm5G8cHJxayNppWsH1p3Hl7BSqEsS0ArziPel4jAej9iDQ8gfKZQST58smz8r0U9UgdUqU7nKKXp5dE8OaqLTbzJE0R8wtUCPKYDdiRuf0DxKbSdCY+kbTNcmKWWTgQQChnLG3fEH3ontKT6gs06FkfvGuD7KMYp2IwjbNYzkghVWCR28WHtR1UFbuTUziJHszJBLJtlv1GVm9sisHjvGzFFjbo529ZjwCx/G57+FI9KlrCBAuIfv8yizDNXJJa4cFVEZXzwktmpS7ctmFhf9QafJl4/4BRg7/hSIYgJ763oblx/K6vwp/wejyq7gPZfHNS89nZyyyoRQCJ0AiFrmuWt/NNrC5eMlVO2hv29zlcghB0qQhwKxiS1oUuMv3mUhTErfw4aEdyKoBakMc9RCaE6PUlUvXD8Xwb4LQSHqmiVEn5jc2ycWDw3k9ZyrEoODqpiYiG6Cfq2WlyLgXedByHJbtqcClxpvFYfqOMVNhOoJtTG1zYixfRog9S4mOpDRjJbefbQos20FIvo3pHCm8907IqHoJgp+5LX+02mpxZXKRjicX9PJc42EGVMiaaZc69YBcnaNKc6JYskwms8lgwjzi/aimfOSAp+3BpbQff856UJgK8YGbAUZAi0YSVSq6+Z3fyAVF8PUauOYeUqbfx3oFnwRP6QGMW02EaV2ryxdVv79xNfkSXBKvsTmV1suNAjI4BsVDwtmuH0UuMinCU/PwOtk54LwUWz3LK8atyWaQxUYvWSP16SrsA0B3wvkfPxb89w=="
-  },
-  {
-   "version": "0.3.206",
-   "date": "2026-12-16T00:14:55.275Z",
-   "file": "hydra-0.3.206.hydraenc",
-   "size": 1019982,
-   "sha256": "6bc4d1bf4d90faad2d19666dd31e0bd1bbff1b00f0a1c8abcf66f4f44185a7a2",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.206/hydra-0.3.206.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCkWt6tqUH/4CjVXXBEq8UWsXNzLNkabVzVJNFmfsLvZpAA9CQLobYWcTwyA8OsItcjZvgF4x+NO9xn+XQ4QgTChoD23+0M2+qzy+LEkwUrDMmyJkd79AobZrvYwseEu6vZVXJ0/sCLYF3ynqQe/s65ZdUcY0PkPwHYwnVSO0vdzAxXxvDtpZUo7FYh+gOq37pELGZzMmVgzSWQPIEr8Do8PIR14qHwyD8VhIf/10qW8ZSfc0TSCa+Ik23asjLotVVmELGoxuBbSsAiJ10T7MmpXpOrfCIKDPYHpEC0S5rLYXOiy8g7QKPai15OQZE3gVGB9veU7V54PBC87DO4U2lfp7fRyJEMU8VhQVRoe30KArUQszoVFY+M+kTdfEc7ylRoluEuoWof50CjnS6gAlOws+AUTrIeWP7pjnNpWTDM+zWniFuW4w8U6Nfy2gtISbwwSXfm5Q0hDVxHOSqF48V4JsWiyGaY1120U0/h3YAzcgLVJ9jrWTCPrXtVXCC/t6kFAUn4S30WMlwd7d2cNFX0M+a1/sIQAxOaG+KSWUtsctpZUs1xASDuL7OxLn31URv/mRzEL85yxmSmx7l17EEusDTYSpNXwRRPf+4BwoWIKqWBkKDnBhxExQsKk6T0eAlN5ZZdnXBlpgRtKspn6v2U40+196MDhJLywy1ghhQvm5aiNg5cpyjvLDpsN3LRdgYv1SpJU="
   }
  ]
 }
