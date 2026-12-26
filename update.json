@@ -1,29 +1,39 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.264",
- "generatedAt": "2026-12-25T23:32:31.924Z",
+ "latest": "0.3.265",
+ "generatedAt": "2026-12-26T01:40:40.129Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
  "format": "HYDRAENC1: PBKDF2-SHA256 + AES-256-CBC + HMAC-SHA256 around a HYDRAPKG1 gzip container; see install.ps1",
- "files": 226,
+ "files": 227,
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
-   "hash": "666b8f18a232f6170e5832d8d8afa934c6b6b7faca4fcc8006dc4c3107af6072",
-   "file": "hydra-graph-666b8f18.hydraenc",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.263/hydra-graph-666b8f18.hydraenc",
-   "size": 1301582,
-   "sha256": "ba08ec7e775e9dc4f12e881cbfb97da3ea227c811f18081191a293181a1921d2",
+   "hash": "71e2fa8c10cb253619445070f577175ff88e73404f61a9fef003366e93280899",
+   "file": "hydra-graph-71e2fa8c.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.265/hydra-graph-71e2fa8c.hydraenc",
+   "size": 1301694,
+   "sha256": "afd43d787335f3e164ef85d2a61cfb47228e0a683bf6c28cca11045f5c73daa7",
    "encrypted": true,
-   "release": "v0.3.263",
-   "date": "2026-12-25T23:24:23.263Z",
-   "plainSize": 18427390,
+   "release": "v0.3.265",
+   "date": "2026-12-26T01:40:40.129Z",
+   "plainSize": 18428464,
    "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
  },
  "versions": [
+  {
+   "version": "0.3.265",
+   "date": "2026-12-26T01:40:40.129Z",
+   "file": "hydra-0.3.265.hydraenc",
+   "size": 1083870,
+   "sha256": "ee7e1f170e91488e6969ee13eb54f22726b3ff12089393d5306d7bb635392ff7",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.265/hydra-0.3.265.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCmI1xMEte7047Q4k7SpG0BcBRwkATb0H7H1PH8HUD1+DAA9CQDkT4H87FGSB98itnfm0+yHWvYjDcWkOoPNzSkFM5wXZ7ZpsfMs5QDn1bCXSJ+99f7AZIoVWbqGHkdQsyQJH/rJIbwd1jJA6LA1r2Alu2HByNEaIRKsUAzdvUTEqqDs/od9pY2vaQrI49r9+yLZFJBx0J9N67/EjLgxtHRzMDPVp5boIzK6QWD0TsOONJWc+RQnAMjHZzOnhIbYzOOn9+4BKGeHfS1/sz0zeucEPyCqsQlhNakAqBrT4ulFbGthqLWQc+BtqiS+P6gDryKmoUYXMZuQXoho+Pl4t8qgiLsI6VWvoj4PTI5WABMN173ZES5Jy++9pcODnW+k8lbt4W/T7htrT5JiwQXLiuEEJIkRjw2PJoWvZlSE4FKQIKlsfDBDGp0U/9SJaQ9b4E4aEyvbWwskcyu8WdI6BQtHECEVVLS2Tbwk/PlhqZ7td5npQgNKzSGFMvnRMf2kD7bu7h0rGU4VFQLAAvMYa0PPIG61auA9kh9bG/N51HbN7buzZ3C/WO6gOzo9JVcaI8IdyfFvdnrxX16ORwDc85MOctEgv+xb7CgBbIMQfwRO8exYi/Pq0uYWg4HfJIMVboKklONqc6g5QCMvLVt643JA0+gjkX68DEUgMpuPN1zHCHg/NfCdw2hTRX29d39KYVIZs3G3Aw0qcod3r2I9WJoSErMrkT26CxeRaznhOOyln1R/R0+LJ/o+H1hkott0YGHALNghXIVyGD7lG62mPNnOKVwYrNLm8wqLeyrJF9d5g7kAKmduUehyW3t/XkTpl8nQYsAXFCCC4vNml4kEkj8t6CqepxS/cJgkdkB/ACMNaJnkGH03n/9a2mdqdQ11UhixriycLf8rTTNNH2Q4JnMEo8PLdL5TUu5i7zaDTevVXn0khYD/pahZk2oPtgi56WBVJZotegEp24NW7D8RbZXN5DHXnlp9yH9FyfnBgLyfk+xDfD7z8OdDjptS7ss+Q0cARNLeCUoQ0FA/hSJz7FSSZrgpPoRrqhFW1cStX5rv1RJDT4Mxaay2Hq20Lde9UzVwwjjs="
+  },
   {
    "version": "0.3.264",
    "date": "2026-12-25T23:32:31.924Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.201/hydra-0.3.201.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCq0NGmaAIAb6K/Er/VGuSASlVZKHfKLjTRAkPiL+Sy8ZAA9CQH7FRLV+X1fE93VjgYEyYaJBMoayQ6z4SNUQn6h0Aj6ZKBQKZ+yMjkGBMlFZXsO8GpzK7uEC89RaUltMaxOWXxlB7Z70w+6gm95fVN6zZCcNvyWJkS0TTtL0kljPFWkesZgoTz4GbeMGqmfsYMGOle0="
-  },
-  {
-   "version": "0.3.200",
-   "date": "2026-12-14T17:16:48.062Z",
-   "file": "hydra-0.3.200.hydraenc",
-   "size": 976862,
-   "sha256": "653b0c573c50012bcfcd5ba7f947db629b82eb6a34ec5a0b1a460ab19bb0b53b",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.200/hydra-0.3.200.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCuUjrWMh6NGhRrCZ+eYw5Q6penZ9jvL9PhwCeUmvxwz8AA9CQDbGc726VrVGD3d0wC14J4VOvGyRMVL5PBOD84EMT27lkBG9Bvstun3HDzqBqSSg0oBHpWEFE14biGeEtQIjamAvkd4O0KmOeTWaXt9LjQivR0aA7oxx27kfqYLeK/AMG5QSOfCnNKafAepn2opB8UIcTY49+pDpi0L8WfY1bAqn"
   }
  ]
 }
