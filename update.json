@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.284",
- "generatedAt": "2026-12-27T12:35:18.196Z",
+ "latest": "0.3.285",
+ "generatedAt": "2026-12-27T12:45:53.805Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -11,19 +11,29 @@
  "optionalAssets": {
   "graph": {
    "path": "semantic_space/graph.local.json",
-   "hash": "e88182f759788ecac4b83b0c071da3d580e5516fcf009b910378f6a777788a51",
-   "file": "hydra-graph-e88182f7.hydraenc",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.283/hydra-graph-e88182f7.hydraenc",
-   "size": 1303646,
-   "sha256": "d5108a8b8172742d317727b19686da6831278a0145898f64d030c96ae7e7f9f8",
+   "hash": "310173fef1332cba421ffc46dcb49a2d4be6b9efb35366faf438caab780410a3",
+   "file": "hydra-graph-310173fe.hydraenc",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.285/hydra-graph-310173fe.hydraenc",
+   "size": 1304094,
+   "sha256": "a2b3ee69346d406187261ab858c5ead39998310810f53870051970dcb11ad755",
    "encrypted": true,
-   "release": "v0.3.283",
-   "date": "2026-12-27T12:06:33.397Z",
-   "plainSize": 18447952,
+   "release": "v0.3.285",
+   "date": "2026-12-27T12:45:53.805Z",
+   "plainSize": 18452172,
    "why": "the index of chats for «Смысл»; optional, downloaded again only when hash changes"
   }
  },
  "versions": [
+  {
+   "version": "0.3.285",
+   "date": "2026-12-27T12:45:53.805Z",
+   "file": "hydra-0.3.285.hydraenc",
+   "size": 1114590,
+   "sha256": "3ab76b960ec3312acc98ede1056ed071fbe31f12f6cb40ce583bbf6386ec3347",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.285/hydra-0.3.285.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCn2SsLzDd18j/B7FdSWHl1wsSF22ceWYjssuTWfMyfbAAA9CQB7VxHAFyc/6vEvEQn5LXFv3N9YmiklrRk14T1IuY0ndgRFQy1IFVfZq/7WuqvgulekyyKNaZ48Dl0uK+KlbzEUOb9/N8WG0OcIFjpd/LqD9GCBvs6YjALbTAsgZfbV/yQ3GMoDAVeHFFC04Varp5LP40ojv4nLWD2NVn5ycz4a/"
+  },
   {
    "version": "0.3.284",
    "date": "2026-12-27T12:35:18.196Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.224/hydra-0.3.224.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCt0DuO1dWa6VffOP6GLaDEmwcnBOSD99X52UyKl/bxMeAA9CQK1HXQ+Us1ZkYlgflVOyS3rMNyKd/MLaulwU/FAJf8iIin+bt/JtZaRrF79K1AZwJyP9zXM5kVocaT8xxoyaDODRXHKvzMIenyqvnk9i5QoWexbrYbfoLm6dp1xOACxMuhqZeu/N54H3hqLggj5+Laaqz/1WPCmlqQ4C2J4UUyVTT1keBTfdMLVAXTNwA9Gx+gGE0FG3CC+k1SBOz6BGYbAbNHd0+b0lxyRyuhK53FqM75eat7NX0xlgiFy1sbuRuj+qA9xXuqjYwQUmXetK7y+en8B37dxt72Ezq7vARhWQ0cRwUPpS5Tlrc86PiBuNPLSGJS7jWCj6iZH0AClByyHSfWUc+ePJRNOkOB/MEeExD+oxTJekE9DoQZszYJMF2MksTjopYjBYH3y7uci2b44EEPwdwiKh6W2A9mAaxtE9eP/1GFfjvl8W1DaMvrmSl9nqJG/l+rb3RHJxAS4tcGBGRVHaNFiT0pCzJiN1UQWS9dUqab+A4DneZdxuotX6LjzGY6eIJ2oOT3XnIn956BnJIW7pXTuah5by2RRxc7Z6L25OhEVTS1mv7QBlMS8AxD/G3uodAojCalw35KWIfjE="
-  },
-  {
-   "version": "0.3.223",
-   "date": "2026-12-20T14:58:12.732Z",
-   "file": "hydra-0.3.223.hydraenc",
-   "size": 1037790,
-   "sha256": "6a9e978ba9deb96b82135a0fbb58a74fd2906b76ecd6b4c319c801eab8eb39ca",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.223/hydra-0.3.223.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCtYvRzZX368a6omXxDqIF0tQCjXMZUOPPmQ0G52UuJiPAA9CQGHss3W0Ykve8RF/IT5Z6D+yIo2TC5QMBmY7DcxZ8mJV7SMaDba1myu+fMTpCrk2h7Z3s+rFMITWA94ndcY5slp+6M2UyG2a4QbV0DptUqKIVREJ36EGx3c1KtUV74Hh4w2UX7jwUL64tN5NphVZXT42g8YLzWWIilATw/7aKSUuDt4kKbzPjPXA3nB7OGb76CJ92PUS+qyBATgy4INYzCYRDPqa3cAwDVsU8KmwRu2qYPmuZczbaZF983Xxm1ooCYbx52eI/KlAGeWpY+aBLCDgbRY1KsND2HAc5ZHUIff+194jXer4NfMHknJ4v8w041IaoOtWUY5WVI5rAq8EkD3TwZL0xsyxVwFQmq/hdgLneJc2C3rhLvMCNKUGWKFloSZhxZC7w9KEv6rq+hBX3cjJVek5bjUMCTC1mqVzXSPT7anqSn8K/wIaq3xth8eGqdPQ3A6PJjdd3mXlH29xfwJXN4lYeU4U/s5EEhA+lH+1GxxzGowFB+0N4AZx+NUSlt1QiPK3JNfQlagNgDv/KQvD4ePebQiYSQBk8i9RT0x/ZUus/A9VvXnsRt/GJgpLcZe2yjk0idBXmn0tGsTivVBzI1puB7QDGxtDb+XDnJDqnwyFg8KcBHY4EvfgLSV7kki2M74D/udG4TLuwfBPMpyaw7m9WVG+prEC/+yd1OD8oakV1/Q414GljgGiG1YQpMsrlOyZF6RuS9iTZn5CzwsQ0QyBqqLPD3QQDcDfbCz37j5DZlH2ZPDH693o6fMKKjMofks+TYbgeC4ArZslSWJRodA+m442NUx2dUNdHngIyAxtHdqhp6jrHQlF15fEH9vTiA8pRaCaCCrH9ifxakrbKSmRS2xXfvPmHCfLaSQK74Vp8aPq9nkquZhnuTm4WTUIpvhzbhVuXs+SMEm51T7mvOS8F/OU5CwnjzICV/Si05XjbVl3uDR9Z345s495PuUxdLrMzIiA/2qtzz8jgOo="
   }
  ]
 }
