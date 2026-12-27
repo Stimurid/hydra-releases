@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.290",
- "generatedAt": "2026-12-27T14:46:48.863Z",
+ "latest": "0.3.291",
+ "generatedAt": "2026-12-27T14:50:45.150Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.291",
+   "date": "2026-12-27T14:50:45.150Z",
+   "file": "hydra-0.3.291.hydraenc",
+   "size": 1117854,
+   "sha256": "a550c0c11a5e9d81e5491c90b0ed59004b8004c93ef0a9a97fe864dd9c345e12",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.291/hydra-0.3.291.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCr+U39dg/XDXSBxVNzy9ScX2JJzMqhK9oHjAlTQPaQ0/AA9CQNkpsxNf9RRLBy+duky7UAILesfstKzfpRYARvKTj5Qr83zis8FtQRfP+GzEpcdM8hJlh32G0WjQ9UKQ2WhY5/GGwsNg3ipvUE5fAwR9l0P8447ots5SH7p+Sj3jOagBGyVaR9LGPSHYofza0vSRtdiJG0t5kuaiR3nej2M4cfgT"
+  },
   {
    "version": "0.3.290",
    "date": "2026-12-27T14:46:48.863Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.229/hydra-0.3.229.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCpVZFUnDv5ku11wj/sxaT21EGAcM2s2IbkFTC0+m31SXAA9CQC+I5xLmSbZmYXAjEk6EZ+H04h/uK96mz63iEk7oX9mGYU8DTpDailjW7+lIdWYW7YXotFGeP4R49GRILlkCdkWCj9aj2cnTowNVOzyvsPvh06TCvk4V3dqHF1clpNtOrDj+tMFloZ7AP+jqGVe9B2WqVZ317ndpFKw26IHuUE3CXanEpyW9mjVcPKk1k3wUOg=="
-  },
-  {
-   "version": "0.3.228",
-   "date": "2026-12-22T13:51:15.378Z",
-   "file": "hydra-0.3.228.hydraenc",
-   "size": 1039262,
-   "sha256": "f9236005cb51bc328bca6b021f1d52f645a8a72d5de823ed0dabbed5b2fc9044",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.228/hydra-0.3.228.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCimHsZSU/aGe2FvzckkZJ3tQr87uZ1ojgRlYuUabyy7gAA9CQHfqFCT5sxScyBgmMzjT2wbwUbwbrNsucDRtZeBtNvQwqLxQdd233D+102kTKK5YiF/tnmK+vhufYxubbO93k8L/DEYY0A4oNP5qhgc2ziAdfL29wq1c+UhNcFfb1CtsVlSLkhONn3MQvgUgclmnYzO7X8X3UdxXo+OsgX6tro1t+HfH6ouYweQjAgHRn5ERCQ=="
   }
  ]
 }
