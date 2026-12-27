@@ -1,8 +1,8 @@
 {
  "schema": "hydra.update.v1",
  "repo": "Stimurid/hydra-releases",
- "latest": "0.3.288",
- "generatedAt": "2026-12-27T12:59:09.665Z",
+ "latest": "0.3.289",
+ "generatedAt": "2026-12-27T13:14:15.574Z",
  "encrypted": true,
  "extensionName": "HYDRA ChatGPT Bridge",
  "minimumChromeVersion": "111",
@@ -24,6 +24,16 @@
   }
  },
  "versions": [
+  {
+   "version": "0.3.289",
+   "date": "2026-12-27T13:14:15.574Z",
+   "file": "hydra-0.3.289.hydraenc",
+   "size": 1117374,
+   "sha256": "d5d71db551680071134e063af54e5ee4c941e60e1313d91ee2818202077e1f47",
+   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.289/hydra-0.3.289.hydraenc",
+   "encrypted": true,
+   "notes": "SFlEUkFFTkMxCo75mP3e98NRrygs0m8dudSA6HC+ee+otGVkG+oP4ZEgAA9CQDpe0brYnKJ+hfuupLnrnjBp9Nu/3YLQQXr4hONlxvQhferIJmYzW9Lv7Z+1Vwv7lMOfAxRAFZdMFsgKVAPxxawn1xLd9J0q8RtXCNW5/FaQlXPTjp2tQH4zX3OkUI1QJPAHngaDpUA6/5iDwnmsGrP7CnyIwCorze7vjOXAOIBA"
+  },
   {
    "version": "0.3.288",
    "date": "2026-12-27T12:59:09.665Z",
@@ -613,16 +623,6 @@
    "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.227/hydra-0.3.227.hydraenc",
    "encrypted": true,
    "notes": "SFlEUkFFTkMxCuo/hSt5x2YtIB+CpqWB3u1MgAKTz9BDxypiyqALPOlyAA9CQCR2iyr7oY1s8hfEqmHTpfaEWimVICCfDfIkD5e+maeA84PYBnVurPeiNf6kf6133GjRlY/eR6/YtSR6dm1ZUbh3Tns1wQpwQo18luTGN3v4JwW4pW7fVvJimZvvOWFMkCo/SANpEX9HyUbZ1+qrKb4TWJYu9VTUTOWjdHFGxR/g"
-  },
-  {
-   "version": "0.3.226",
-   "date": "2026-12-21T09:23:08.581Z",
-   "file": "hydra-0.3.226.hydraenc",
-   "size": 1038894,
-   "sha256": "0da0d890006dfa1bbec1c34ae3b2e43bba790ceb662c25a822f3e5982e6d06be",
-   "url": "https://github.com/Stimurid/hydra-releases/releases/download/v0.3.226/hydra-0.3.226.hydraenc",
-   "encrypted": true,
-   "notes": "SFlEUkFFTkMxCvzWfzDaeYL6Zo5YP2jHlU+F34Nhv1/4V6b5D74EtzitAA9CQPo2VZ7uFoD0x3Sy5dhx4ZgYbohlrxkQSFxCRG3mjLH1LzURmSOGU864dRwSCUerwe6uRZxBvHypb5G66csem9pN7gE+wHQsu8R1XLTEh7p9Yw6zMT0xZTnz7bFOuoSv0udOUzDU0/sBZ+ASHUTKO0piiS9UYwaJ9H/P0DKTH77hfVLkuWkHPFNAJ40is3HAXw=="
   }
  ]
 }
